@@ -15,12 +15,22 @@
         "slide_main": {
           "type": "slide",
           "settings": {
-            "image": "",
-            "image_mobile": "",
             "promo": "<p>Get additional -5% with a promo code: <strong>WOK5</strong></p>",
             "title": "Black Carbon Steel Wok 13.5\"",
+            "subtitle": "",
             "button_label": "Shop Now",
             "button_link": "shopify://products/13-5-inch-pre-seasoned-black-carbon-steel-wok-flat-bottomed"
+          }
+        },
+        "slide_video": {
+          "type": "slide",
+          "settings": {
+            "video": "shopify://files/videos/Wok-PPC_2_1_compressed.mp4",
+            "promo": "",
+            "title": "",
+            "subtitle": "",
+            "button_label": "",
+            "button_link": ""
           }
         },
         "slide_AHhHVE": {
@@ -30,9 +40,9 @@
             "image_mobile": "shopify://shop_images/bg_smrt4.jpg",
             "promo": "",
             "title": "Iron frying pans",
+            "subtitle": "From raw iron gifted by nature",
             "button_label": "Find out more",
-            "button_link": "shopify://collections/black-carbon-steel-skillets",
-            "subtitle": "From raw iron gifted by nature"
+            "button_link": "shopify://collections/black-carbon-steel-skillets"
           }
         },
         "slide_GK3Wpi": {
@@ -42,9 +52,9 @@
             "image_mobile": "shopify://shop_images/bg_smrt1.jpg",
             "promo": "",
             "title": "Iron Wok (99% Fe)",
+            "subtitle": "From raw iron gifted by nature",
             "button_label": "Find out more",
-            "button_link": "shopify://blogs/articles",
-            "subtitle": "From raw iron gifted by nature"
+            "button_link": "shopify://blogs/articles"
           }
         },
         "slide_BfdHrP": {
@@ -54,9 +64,9 @@
             "image_mobile": "shopify://shop_images/Chef1.jpg",
             "promo": "",
             "title": "Chef's cookware",
+            "subtitle": "Stir-fry like a Chef at your home!",
             "button_label": "Find out more",
-            "button_link": "shopify://blogs/recipes",
-            "subtitle": "Stir-fry like a Chef at your home!"
+            "button_link": "shopify://blogs/recipes"
           }
         },
         "badge_good": {
@@ -86,17 +96,6 @@
             "label": "In the List of",
             "quote": "“The Best Cookware for Glass Stovetop”"
           }
-        },
-        "slide_video": {
-          "type": "slide",
-          "settings": {
-            "video": "shopify://files/videos/Wok-PPC_2_1_compressed.mp4",
-            "promo": "",
-            "title": "",
-            "subtitle": "",
-            "button_label": "",
-            "button_link": ""
-          }
         }
       },
       "block_order": [
@@ -123,28 +122,32 @@
           "type": "category",
           "settings": {
             "title": "Carbon Steel Woks",
-            "collection": "carbon-steel-woks-new"
+            "collection": "carbon-steel-woks-new",
+            "image": "shopify://shop_images/wr3.jpg"
           }
         },
         "category_2": {
           "type": "category",
           "settings": {
             "title": "Carbon Steel Skillets",
-            "collection": "black-carbon-steel-skillets"
+            "collection": "black-carbon-steel-skillets",
+            "image": "shopify://shop_images/sks4.jpg"
           }
         },
         "category_3": {
           "type": "category",
           "settings": {
             "title": "Accessories",
-            "collection": "accessories"
+            "collection": "accessories",
+            "image": "shopify://shop_images/aw1_73c3789a-224a-4505-b7bc-1fd471dc3683.jpg"
           }
         },
         "category_4": {
           "type": "category",
           "settings": {
             "title": "Bundles",
-            "collection": "bundles-new"
+            "collection": "bundles-new",
+            "image": "shopify://shop_images/bs2.jpg"
           }
         }
       },
@@ -213,89 +216,6 @@
         "aria_label": "Why shop with us"
       }
     },
-    "yk_faq": {
-      "type": "yk-faq",
-      "blocks": {
-        "faq_item_k9DbgQ": {
-          "type": "question",
-          "settings": {
-            "question": "How to choose a Yosukata pan?",
-            "answer": "<p>There are several things to pay attention to when choosing a professional wok. First of all, be aware of the thickness. A thicker skillet will heat up more slowly but will hold the heat better and be less likely to warp. Second, consider the size and shape of the wok. A 13.5-inch wok is a good size for most kitchens; if you cook for a big family and have a lot of space, choose the 14-inch wok, and for one or two people the 11.8-inch wok is enough. Next, pay attention to the size or style of the handle — you want one that will be comfortable to use. Another important feature is the material your pan is made of. The most popular choice is carbon steel, which heats up quickly and evenly. <a href=\"/collections/black-carbon-steel-skillets\" title=\"Black Carbon Steel Skillets\">Carbon-steel skillets</a> are durable and can be used for a variety of cooking methods.</p><p>Finally, decide whether you want to choose among the <a href=\"/collections/flat-bottom-woks\">flat bottom woks</a> or <a href=\"/collections/round-bottom-woks\">round bottom</a> units. A round-bottomed wok is best for authentic stir-frying, but a flat-bottomed alternative will work fine if you only have an electric stove. If you already have a round-bottomed wok, think of purchasing a special ring among other <a href=\"/collections/accessories\" title=\"Accessories\">skillet & wok accessories</a>.</p><p>Now that you know how to choose the <a href=\"/collections/blue-carbon-steel-woks\" title=\"Blue Carbon Steel Woks\">best carbon steel wok</a>, it’s time to look for some tasty recipes!</p>"
-          }
-        },
-        "faq_item_ADM9y8": {
-          "type": "question",
-          "settings": {
-            "question": "Where are Yosukata woks made?",
-            "answer": "<p>Our woks are authentically crafted in China using exclusive designs created specifically for Yosukata. The raw materials for our products are sourced from reputable suppliers to ensure only the best-quality products are used in manufacturing. Our design is created for everyone who loves to cook, from beginners to experienced chefs.</p>"
-          }
-        },
-        "faq_item_rgXqTA": {
-          "type": "question",
-          "settings": {
-            "question": "How to season new cookware?",
-            "answer": "<p>Before you start cooking with your new wok, it’s important to season it properly. This will help prevent food from sticking and make the pan easier to clean. To season yourpan, heat it over high heat until it is very hot. Then, add a tablespoon of vegetable oil and swirl it around the pan. Remove the pan from the heat and rinse it with hot water. Now yourcookwareis ready to use! We also recommend you watch our video about<a href=\"/blogs/video/how-to-season-a-wok-basic-oil-method\" title=\"How to season a WOK (basic oil method)\">Yosukata wok seasoning</a>with detailed instructions on the whole process.</p>"
-          }
-        },
-        "faq_item_F4mhw9": {
-          "type": "question",
-          "settings": {
-            "question": "Can I use a Yosukata skillet with an induction cooker?",
-            "answer": "<p>Yes, you can! Yosukata flat-bottom woks are made of a special kind of carbon steel that is compatible with all types of cooktops, including induction ones.</p>"
-          }
-        },
-        "faq_item_LBp4tE": {
-          "type": "question",
-          "settings": {
-            "question": "Can I clean my Asian skillet in a dishwasher?",
-            "answer": "<p>No, we do not recommend cleaning your Yosukatacookwarein the dishwasher. The harsh chemicals and heat can damage the pan and ruin the seasoning. Instead, clean your wok by hand using hot water and without detergent. If food is stuck to the pan, you can use a little bit of vegetable oil to help loosen it.</p>"
-          }
-        },
-        "faq_item_EeW4q9": {
-          "type": "question",
-          "settings": {
-            "question": "Do I need to season my wok, skillet before use?",
-            "answer": "<p>We recommend seasoning your wok before the first use because it is necessary to carefully clean the pan after you receive it from the store to get rid of any residue from the manufacturing process. Seasoning your wok will also help prevent food from sticking and make the pan easier to clean. Before seasoning your pan, use mild detergent and hot water to clean the surface, then dry it with a kitchen towel. Using a large lid, put the pan on high heat until it becomes quite hot. Then add a little vegetable oil. Swirl the pan to coat it, then remove it from the heat and wash it with hot water without detergent.</p>"
-          }
-        },
-        "faq_item_NAxUGb": {
-          "type": "question",
-          "settings": {
-            "question": "What can I cook in an Asian skillet?",
-            "answer": "<p>The possibilities are endless! You can use your wok to stir-fry vegetables, meat, seafood, rice, noodles, and so much more. The key to success is using the right ingredients and cooking methods. For example, you can use a marinade to pre-season your food, or you can add a sauce to your stir-fry to give it more flavor. You can also experiment with different cooking techniques such as steaming, deep-frying, or braising. However, try to avoid overcrowding as this will make it harder to cook your food evenly.</p>"
-          }
-        },
-        "faq_item_hiiXmB": {
-          "type": "question",
-          "settings": {
-            "question": "Yosukata cookware reviews",
-            "answer": "<p>If you are interested in reviews from people who’ve already purchased our woks, check them on the product pages. Thus, you can find out more about a certain pan. We are confident that you will be happy with your purchase, but if for any reason you’re not satisfied, please feel free to reach out to us and we will be happy to help.</p>"
-          }
-        },
-        "faq_item_get_wok": {
-          "type": "question",
-          "settings": {
-            "question": "How can I get a Yosukata wok?",
-            "answer": "<p>You can purchase a Yosukata wok right here in our store: choose a model, add it to your cart and check out. All major credit cards are accepted. We also have a variety of <a href=\"/collections/accessories\" title=\"Accessories\">accessories</a> to help you get the most out of your wok pan, and we offer <a href=\"/pages/warranty-and-returns\" title=\"Warranty & Returns\">returns</a> if you’re not completely satisfied with your purchase. You can find more information by <a href=\"/pages/contact\" title=\"Contact\">contacting us</a>.</p>"
-          }
-        }
-      },
-      "block_order": [
-        "faq_item_k9DbgQ",
-        "faq_item_ADM9y8",
-        "faq_item_rgXqTA",
-        "faq_item_F4mhw9",
-        "faq_item_LBp4tE",
-        "faq_item_EeW4q9",
-        "faq_item_NAxUGb",
-        "faq_item_get_wok",
-        "faq_item_hiiXmB"
-      ],
-      "settings": {
-        "title": "FAQs",
-        "first_open": false
-      }
-    },
     "yk_special_offers": {
       "type": "yk-special-offers",
       "settings": {
@@ -306,6 +226,7 @@
           "stainless-steel-cutting-board-14-6x10-inch",
           "black-carbon-steel-wok-3-5-inch-wooden-wok-lid"
         ],
+        "collection": "",
         "limit": 8,
         "show_rating": true,
         "show_compare_price": true,
@@ -329,30 +250,30 @@
           "type": "feature",
           "settings": {
             "fallback_image": "yk-feature-heat",
-            "title": "Heat and Seasoning Retention",
-            "text": "<p>Yosukata’s skillet pans stay hot for longer, cook your food evenly, and suck up seasoning from everything sizzled on it.</p>",
             "image_position_x": 50,
-            "icon": "flame"
+            "icon": "flame",
+            "title": "Heat and Seasoning Retention",
+            "text": "<p>Yosukata’s skillet pans stay hot for longer, cook your food evenly, and suck up seasoning from everything sizzled on it.</p>"
           }
         },
         "feature_maintenance": {
           "type": "feature",
           "settings": {
             "fallback_image": "yk-feature-maintenance",
-            "title": "Easy Maintenance",
-            "text": "<p>Say goodbye to scrubbing burnt pots and frying pans. These skillets and wok pans can be easily cleaned with warm water and dried immediately.</p>",
             "image_position_x": 91,
-            "icon": "drop"
+            "icon": "drop",
+            "title": "Easy Maintenance",
+            "text": "<p>Say goodbye to scrubbing burnt pots and frying pans. These skillets and wok pans can be easily cleaned with warm water and dried immediately.</p>"
           }
         },
         "feature_options": {
           "type": "feature",
           "settings": {
             "fallback_image": "yk-feature-options",
-            "title": "Endless Options",
-            "text": "<p>In addition to using your skillet on the stovetop, you can place them in the oven for baking and serve in them directly for a professional look.</p>",
             "image_position_x": 50,
-            "icon": "oven"
+            "icon": "oven",
+            "title": "Endless Options",
+            "text": "<p>In addition to using your skillet on the stovetop, you can place them in the oven for baking and serve in them directly for a professional look.</p>"
           }
         }
       },
@@ -448,7 +369,9 @@
       "blocks": {
         "judgeme_carousel": {
           "type": "shopify://apps/judge-me-reviews/blocks/featured_carousel/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
-          "settings": {}
+          "settings": {
+            "maxwidth": 1080
+          }
         },
         "review_1": {
           "type": "review",
@@ -605,21 +528,18 @@
       "type": "yk-brand",
       "settings": {
         "title": "Behind the Yosukata Brand",
+        "title_mobile": "",
         "text": "<p>When it comes to dish excellence, there is never a detail that we overlook. More and more of us care about organic, healthy ingredients that are rich in taste and flavors but forget to pay attention to kitchen cooking utensils. Nature has provided us with a solution that has been forgotten in the pursuit of convenience: fire and iron.</p><p>We are chefs who care about flavor and can distinguish between a high-quality pan and one that is cheap tin. We are constantly sourcing and testing to distill the pans that make it possible to create culinary masterpieces.</p>",
         "button_label": "Find out more",
         "button_link": "/pages/about",
         "badges_heading": "Our quality has been proven over the years.",
         "show_default_badges": true,
         "quote": "<p>We founded the Yosukata company to help consumers revitalize the benefits of natural cooking ware.</p>",
-        "quote_author": "",
-        "title_mobile": ""
+        "quote_author": ""
       }
     },
     "yk_chefs": {
       "type": "yk-chefs",
-      "settings": {
-        "title": "What Chefs say about Us"
-      },
       "blocks": {
         "quote_1": {
           "type": "quote",
@@ -643,7 +563,10 @@
       "block_order": [
         "quote_1",
         "quote_2"
-      ]
+      ],
+      "settings": {
+        "title": "What Chefs say about Us"
+      }
     },
     "yk_social": {
       "type": "yk-social",
@@ -653,6 +576,89 @@
         "text": "Join our social media to explore delicious wok recipes and share your culinary creations.",
         "networks": "youtube, instagram, facebook, threads, tiktok, pinterest, twitter",
         "image_position_y": 64
+      }
+    },
+    "yk_faq": {
+      "type": "yk-faq",
+      "blocks": {
+        "faq_item_k9DbgQ": {
+          "type": "question",
+          "settings": {
+            "question": "How to choose a Yosukata pan?",
+            "answer": "<p>There are several things to pay attention to when choosing a professional wok. First of all, be aware of the thickness. A thicker skillet will heat up more slowly but will hold the heat better and be less likely to warp. Second, consider the size and shape of the wok. A 13.5-inch wok is a good size for most kitchens; if you cook for a big family and have a lot of space, choose the 14-inch wok, and for one or two people the 11.8-inch wok is enough. Next, pay attention to the size or style of the handle — you want one that will be comfortable to use. Another important feature is the material your pan is made of. The most popular choice is carbon steel, which heats up quickly and evenly. <a href=\"/collections/black-carbon-steel-skillets\" title=\"Black Carbon Steel Skillets\">Carbon-steel skillets</a> are durable and can be used for a variety of cooking methods.</p><p>Finally, decide whether you want to choose among the <a href=\"/collections/flat-bottom-woks\">flat bottom woks</a> or <a href=\"/collections/round-bottom-woks\">round bottom</a> units. A round-bottomed wok is best for authentic stir-frying, but a flat-bottomed alternative will work fine if you only have an electric stove. If you already have a round-bottomed wok, think of purchasing a special ring among other <a href=\"/collections/accessories\" title=\"Accessories\">skillet & wok accessories</a>.</p><p>Now that you know how to choose the <a href=\"/collections/blue-carbon-steel-woks\" title=\"Blue Carbon Steel Woks\">best carbon steel wok</a>, it’s time to look for some tasty recipes!</p>"
+          }
+        },
+        "faq_item_ADM9y8": {
+          "type": "question",
+          "settings": {
+            "question": "Where are Yosukata woks made?",
+            "answer": "<p>Our woks are authentically crafted in China using exclusive designs created specifically for Yosukata. The raw materials for our products are sourced from reputable suppliers to ensure only the best-quality products are used in manufacturing. Our design is created for everyone who loves to cook, from beginners to experienced chefs.</p>"
+          }
+        },
+        "faq_item_rgXqTA": {
+          "type": "question",
+          "settings": {
+            "question": "How to season new cookware?",
+            "answer": "<p>Before you start cooking with your new wok, it’s important to season it properly. This will help prevent food from sticking and make the pan easier to clean. To season yourpan, heat it over high heat until it is very hot. Then, add a tablespoon of vegetable oil and swirl it around the pan. Remove the pan from the heat and rinse it with hot water. Now yourcookwareis ready to use! We also recommend you watch our video about<a href=\"/blogs/video/how-to-season-a-wok-basic-oil-method\" title=\"How to season a WOK (basic oil method)\">Yosukata wok seasoning</a>with detailed instructions on the whole process.</p>"
+          }
+        },
+        "faq_item_F4mhw9": {
+          "type": "question",
+          "settings": {
+            "question": "Can I use a Yosukata skillet with an induction cooker?",
+            "answer": "<p>Yes, you can! Yosukata flat-bottom woks are made of a special kind of carbon steel that is compatible with all types of cooktops, including induction ones.</p>"
+          }
+        },
+        "faq_item_LBp4tE": {
+          "type": "question",
+          "settings": {
+            "question": "Can I clean my Asian skillet in a dishwasher?",
+            "answer": "<p>No, we do not recommend cleaning your Yosukatacookwarein the dishwasher. The harsh chemicals and heat can damage the pan and ruin the seasoning. Instead, clean your wok by hand using hot water and without detergent. If food is stuck to the pan, you can use a little bit of vegetable oil to help loosen it.</p>"
+          }
+        },
+        "faq_item_EeW4q9": {
+          "type": "question",
+          "settings": {
+            "question": "Do I need to season my wok, skillet before use?",
+            "answer": "<p>We recommend seasoning your wok before the first use because it is necessary to carefully clean the pan after you receive it from the store to get rid of any residue from the manufacturing process. Seasoning your wok will also help prevent food from sticking and make the pan easier to clean. Before seasoning your pan, use mild detergent and hot water to clean the surface, then dry it with a kitchen towel. Using a large lid, put the pan on high heat until it becomes quite hot. Then add a little vegetable oil. Swirl the pan to coat it, then remove it from the heat and wash it with hot water without detergent.</p>"
+          }
+        },
+        "faq_item_NAxUGb": {
+          "type": "question",
+          "settings": {
+            "question": "What can I cook in an Asian skillet?",
+            "answer": "<p>The possibilities are endless! You can use your wok to stir-fry vegetables, meat, seafood, rice, noodles, and so much more. The key to success is using the right ingredients and cooking methods. For example, you can use a marinade to pre-season your food, or you can add a sauce to your stir-fry to give it more flavor. You can also experiment with different cooking techniques such as steaming, deep-frying, or braising. However, try to avoid overcrowding as this will make it harder to cook your food evenly.</p>"
+          }
+        },
+        "faq_item_get_wok": {
+          "type": "question",
+          "settings": {
+            "question": "How can I get a Yosukata wok?",
+            "answer": "<p>You can purchase a Yosukata wok right here in our store: choose a model, add it to your cart and check out. All major credit cards are accepted. We also have a variety of <a href=\"/collections/accessories\" title=\"Accessories\">accessories</a> to help you get the most out of your wok pan, and we offer <a href=\"/pages/warranty-and-returns\" title=\"Warranty & Returns\">returns</a> if you’re not completely satisfied with your purchase. You can find more information by <a href=\"/pages/contact\" title=\"Contact\">contacting us</a>.</p>"
+          }
+        },
+        "faq_item_hiiXmB": {
+          "type": "question",
+          "settings": {
+            "question": "Yosukata cookware reviews",
+            "answer": "<p>If you are interested in reviews from people who’ve already purchased our woks, check them on the product pages. Thus, you can find out more about a certain pan. We are confident that you will be happy with your purchase, but if for any reason you’re not satisfied, please feel free to reach out to us and we will be happy to help.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "faq_item_k9DbgQ",
+        "faq_item_ADM9y8",
+        "faq_item_rgXqTA",
+        "faq_item_F4mhw9",
+        "faq_item_LBp4tE",
+        "faq_item_EeW4q9",
+        "faq_item_NAxUGb",
+        "faq_item_get_wok",
+        "faq_item_hiiXmB"
+      ],
+      "settings": {
+        "title": "FAQs",
+        "first_open": false
       }
     }
   },

@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "main": {
@@ -232,6 +241,7 @@
         "featured_products",
         "share"
       ],
+      "disabled": true,
       "settings": {
         "enable_sticky_product_details": true,
         "show_breadcrumbs": true,
@@ -250,8 +260,7 @@
         "hide_mobile_carousel_dots": false,
         "enable_gift_card_recipient": false,
         "enable_animation": true
-      },
-      "disabled": true
+      }
     },
     "product_tabs": {
       "type": "product-tabs",
@@ -338,6 +347,7 @@
         "one_column_8gLpCt",
         "two_column_tab_QmTHWe"
       ],
+      "disabled": true,
       "settings": {
         "tab_alignment": "left",
         "tab_spacing": 40,
@@ -347,8 +357,7 @@
         "text_color": "#000000",
         "enable_animation": true,
         "section_padding": "section--vertical-padding-bottom-only"
-      },
-      "disabled": true
+      }
     },
     "1763379844eb994b3c": {
       "type": "apps",
@@ -399,6 +408,7 @@
     },
     "recommendations": {
       "type": "recommended-products",
+      "disabled": true,
       "settings": {
         "title": "Recommended",
         "heading_tag": "h2",
@@ -409,8 +419,7 @@
         "enable_animation": true,
         "divider_style": "none",
         "section_padding": "section--vertical-padding-top-bottom"
-      },
-      "disabled": true
+      }
     },
     "yk_product": {
       "type": "yk-product",
@@ -494,8 +503,7 @@
             "text": "Added to your sale discount. Total savings: [savings]",
             "link": "",
             "show_when_sold_out": false
-          },
-          "disabled": false
+          }
         },
         "row_returns": {
           "type": "info_row",
@@ -599,10 +607,10 @@
         },
         "specs": {
           "type": "specs",
+          "disabled": true,
           "settings": {
             "specs": "Material | custom.material | custom.material_photo\nHandle material | custom.handle_material | custom.handle_material_photo\nDiameter | custom.diameter | custom.diameter_photo"
-          },
-          "disabled": true
+          }
         },
         "tab_care": {
           "type": "tab",
@@ -693,8 +701,8 @@
           "settings": {
             "video_url": "https://www.youtube.com/watch?v=JzKLXxAxrzw",
             "video_title": "How to season a wok (basic oil method)",
-            "width": "full",
-            "default_asset": "yk-product-care.jpg"
+            "default_asset": "yk-product-care.jpg",
+            "width": "full"
           }
         },
         "tab_shipping": {
@@ -758,6 +766,7 @@
       "settings": {
         "title": "You may also like",
         "intent": "related",
+        "fallback_collection": "carbon-steel-woks-new",
         "limit": 8,
         "show_rating": true,
         "show_compare_price": false,
@@ -771,8 +780,7 @@
         "badge_2_tag": "Bestseller",
         "badge_2_label": "Best Seller",
         "badge_2_color": "#eecaa1",
-        "badge_2_text_color": "#000000",
-        "fallback_collection": "carbon-steel-woks-new"
+        "badge_2_text_color": "#000000"
       }
     },
     "yk_benefits": {
