@@ -118,6 +118,13 @@
     "home_categories": {
       "type": "home-category-switcher",
       "blocks": {
+        "category_MRdhTi": {
+          "type": "category",
+          "settings": {
+            "title": "",
+            "collection": ""
+          }
+        },
         "category_1": {
           "type": "category",
           "settings": {
@@ -152,6 +159,7 @@
         }
       },
       "block_order": [
+        "category_MRdhTi",
         "category_1",
         "category_2",
         "category_3",
@@ -490,6 +498,7 @@
         "tile_video": {
           "type": "tile",
           "settings": {
+            "image": "shopify://shop_images/13-how-to-season-a-wok-basic-oil-method-1280x720.jpg",
             "fallback_image": "yk-community-video",
             "image_position_y": 50,
             "label": "Video",
