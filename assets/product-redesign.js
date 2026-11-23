@@ -30,7 +30,21 @@ function initYkGallery(gallery) {
     if (prev) prev.disabled = index === 0;
     if (next) next.disabled = index === slides.length - 1;
     if (thumbList && index > 3) thumbList.classList.remove('is-collapsed');
+    // Video slide: no zoom lens over it; a video left playing on another slide is paused
+    main.classList.toggle('is-video-slide', slides[index].classList.contains('yk-gallery__slide--video'));
+    slides.forEach((slide, i) => {
+      const video = i === index ? null : slide.querySelector('video');
+      if (video && !video.paused) video.pause();
+    });
   };
+  // While the video plays the dots step aside, so they do not sit on the player's controls bar
+  slides.forEach((slide) => {
+    const video = slide.querySelector('video');
+    if (!video) return;
+    video.addEventListener('play', () => main.classList.add('is-video-playing'));
+    video.addEventListener('pause', () => main.classList.remove('is-video-playing'));
+    video.addEventListener('ended', () => main.classList.remove('is-video-playing'));
+  });
 
   const goTo = (target, smooth = true) => {
     const clamped = Math.max(0, Math.min(slides.length - 1, target));

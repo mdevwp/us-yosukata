@@ -114,7 +114,7 @@ body.yk-redesign .yk-header [data-js-cart-count].yk-is-empty { display: none; }
 
 body.yk-redesign .yk-header .header__row-mobile {
   width: auto;
-  min-height: 64px;
+  min-height: 56px; /* QA 23.11: was 64px, too much empty space around the logo on phones */
   margin: 0;
   padding: 0 var(--yk-gutter);
 }

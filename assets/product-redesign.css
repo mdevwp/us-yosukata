@@ -18,7 +18,8 @@
   grid-template-columns: minmax(0, 1fr);
   max-width: calc(var(--yk-max) + 2 * var(--yk-gutter));
   margin: 0 auto;
-  padding: 26px var(--yk-gutter) 50px;
+  /* QA 23.11: less empty space above the breadcrumbs on phones, so the product title shows on the first screen */
+  padding: 14px var(--yk-gutter) 50px;
 }
 
 /* Breadcrumbs */
@@ -28,7 +29,7 @@
   white-space: nowrap;
   align-items: center;
   gap: 0 8px;
-  margin: 0 0 24px;
+  margin: 0 0 14px;
   font-family: var(--yk-font-heading);
   font-size: 12px;
   font-weight: 600;
@@ -2169,6 +2170,10 @@ body.yk-sticky-buy-on shopify-forms-embed { --yk-teaser-lift: 80px; }
 .yk-gallery__play:focus-visible { background: #fff; transform: translate(-50%, -50%) scale(1.06); }
 .yk-gallery__play[hidden] { display: none; }
 @media (max-width: 959px) { .yk-gallery__play { width: 60px; height: 60px; } }
+/* QA 23.11: on the video slide the zoom lens is hidden (nothing to zoom), and while the video plays the dots
+   are hidden too, so neither sits over the player's controls */
+.yk-gallery__main.is-video-slide .yk-gallery__zoom,
+.yk-gallery__main.is-video-playing .yk-gallery__dots { display: none; }
 
 /* QA 19.11 p.3: Shop Pay installments as in the design - left aligned, SemiBold, black text. The message itself
    is Shopify's (its wording depends on the price and the installment plans); the Shop logo and the (?) button inside
