@@ -30,9 +30,9 @@
             "image_mobile": "shopify://shop_images/bg_smrt4.jpg",
             "promo": "",
             "title": "Iron frying pans",
+            "subtitle": "From raw iron gifted by nature",
             "button_label": "Find out more",
-            "button_link": "shopify://collections/black-carbon-steel-skillets",
-            "subtitle": "From raw iron gifted by nature"
+            "button_link": "shopify://collections/black-carbon-steel-skillets"
           }
         },
         "slide_GK3Wpi": {
@@ -42,9 +42,9 @@
             "image_mobile": "shopify://shop_images/bg_smrt1.jpg",
             "promo": "",
             "title": "Iron Wok (99% Fe)",
+            "subtitle": "From raw iron gifted by nature",
             "button_label": "Find out more",
-            "button_link": "shopify://blogs/articles",
-            "subtitle": "From raw iron gifted by nature"
+            "button_link": "shopify://blogs/articles"
           }
         },
         "slide_BfdHrP": {
@@ -54,26 +54,26 @@
             "image_mobile": "shopify://shop_images/Chef2.jpg",
             "promo": "",
             "title": "Chef's cookware",
+            "subtitle": "Stir-fry like a Chef at your home!",
             "button_label": "Find out more",
-            "button_link": "shopify://blogs/recipes",
-            "subtitle": "Stir-fry like a Chef at your home!"
+            "button_link": "shopify://blogs/recipes"
           }
         },
         "badge_good": {
           "type": "badge",
+          "disabled": true,
           "settings": {
             "fallback": "good",
             "alt": "Seriously Good"
-          },
-          "disabled": true
+          }
         },
         "badge_seen": {
           "type": "badge",
+          "disabled": true,
           "settings": {
             "fallback": "seen",
             "alt": "As Seen On Serious Eats 2026"
-          },
-          "disabled": true
+          }
         },
         "proof_winner": {
           "type": "proof",
@@ -306,7 +306,7 @@
           "13-5-inch-pre-seasoned-black-carbon-steel-wok-flat-bottomed-wooden-wok-lid-spatula-and-ladle-set",
           "13-5-inch-pre-seasoned-blue-carbon-steel-wok-flat-bottomed",
           "stainless-steel-cutting-board-14-6x10-inch",
-          "black-carbon-steel-wok-3-5-inch-wooden-wok-lid"
+          "black-carbon-steel-wok-13-5-inch-wooden-wok-lid"
         ],
         "limit": 8,
         "show_rating": true,
@@ -331,30 +331,30 @@
           "type": "feature",
           "settings": {
             "fallback_image": "yk-feature-heat",
-            "title": "Heat and Seasoning Retention",
-            "text": "<p>Yosukata’s skillet pans stay hot for longer, cook your food evenly, and suck up seasoning from everything sizzled on it.</p>",
             "image_position_x": 50,
-            "icon": "flame"
+            "icon": "flame",
+            "title": "Heat and Seasoning Retention",
+            "text": "<p>Yosukata’s skillet pans stay hot for longer, cook your food evenly, and suck up seasoning from everything sizzled on it.</p>"
           }
         },
         "feature_maintenance": {
           "type": "feature",
           "settings": {
             "fallback_image": "yk-feature-maintenance",
-            "title": "Easy Maintenance",
-            "text": "<p>Say goodbye to scrubbing burnt pots and frying pans. These skillets and wok pans can be easily cleaned with warm water and dried immediately.</p>",
             "image_position_x": 91,
-            "icon": "drop"
+            "icon": "drop",
+            "title": "Easy Maintenance",
+            "text": "<p>Say goodbye to scrubbing burnt pots and frying pans. These skillets and wok pans can be easily cleaned with warm water and dried immediately.</p>"
           }
         },
         "feature_options": {
           "type": "feature",
           "settings": {
             "fallback_image": "yk-feature-options",
-            "title": "Endless Options",
-            "text": "<p>In addition to using your skillet on the stovetop, you can place them in the oven for baking and serve in them directly for a professional look.</p>",
             "image_position_x": 50,
-            "icon": "oven"
+            "icon": "oven",
+            "title": "Endless Options",
+            "text": "<p>In addition to using your skillet on the stovetop, you can place them in the oven for baking and serve in them directly for a professional look.</p>"
           }
         }
       },
@@ -528,7 +528,7 @@
         "hotspot_wok": {
           "type": "hotspot",
           "settings": {
-            "product": "black-carbon-steel-wok-3-5-inch-wooden-wok-lid",
+            "product": "black-carbon-steel-wok-13-5-inch-wooden-wok-lid",
             "x": 58,
             "y": 59,
             "x_mobile": 55,
@@ -607,21 +607,18 @@
       "type": "yk-brand",
       "settings": {
         "title": "Behind the Yosukata Brand",
+        "title_mobile": "",
         "text": "<p>When it comes to dish excellence, there is never a detail that we overlook. More and more of us care about organic, healthy ingredients that are rich in taste and flavors but forget to pay attention to kitchen cooking utensils. Nature has provided us with a solution that has been forgotten in the pursuit of convenience: fire and iron.</p><p>We are chefs who care about flavor and can distinguish between a high-quality pan and one that is cheap tin. We are constantly sourcing and testing to distill the pans that make it possible to create culinary masterpieces.</p>",
         "button_label": "Find out more",
         "button_link": "/pages/about",
         "badges_heading": "Our quality has been proven over the years.",
         "show_default_badges": true,
         "quote": "<p>We founded the Yosukata company to help consumers revitalize the benefits of natural cooking ware.</p>",
-        "quote_author": "",
-        "title_mobile": ""
+        "quote_author": ""
       }
     },
     "yk_chefs": {
       "type": "yk-chefs",
-      "settings": {
-        "title": "What Chefs say about Us"
-      },
       "blocks": {
         "quote_1": {
           "type": "quote",
@@ -646,7 +643,10 @@
         "quote_1",
         "quote_2"
       ],
-      "disabled": true
+      "disabled": true,
+      "settings": {
+        "title": "What Chefs say about Us"
+      }
     },
     "yk_social": {
       "type": "yk-social",
